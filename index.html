@@ -21,17 +21,18 @@
         smooth=" true" smoothCount="5" smoothTolerance=".05" smoothThreshold="5" sourceWidth="800" sourceHeight="600"
         displayWidth="1280" displayHeight="720">
 
-
         <a-assets>
-            <img id="img1" src="croissant.png">
-          </a-assets> 
-          
-          <a-assets>
-            <a-asset-item id="glbTest" src="cheese.glb"></a-asset-item>
+            <a-asset-item id="model" src="cheese.glb"></a-asset-item>
           </a-assets>
+      
+      
+          <a-marker type='barcode' value='0'>
+        
+              <a-entity scale=".8 .8 .8" rotation="90 20 0" gltf-model="#model"></a-entity>
+            
+          </a-marker>
 
         <a-marker type='barcode' value='0'>
-            <a-image src="#img1" rotation="270 0 0" width="2" height="2"></a-image>
             <a-text value="tres bien!" side="double" position="0 0 -1.3" rotation="270 0 0" width="10" color="red"
                 align="center">
             </a-text>
